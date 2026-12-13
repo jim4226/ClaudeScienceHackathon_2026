@@ -167,8 +167,9 @@ be run with:
 
 ```bash
 cd electrical-body-clock/demo/hf_space
+python -m pip install torch --index-url https://download.pytorch.org/whl/cpu   # CPU-only torch
 python -m pip install -r requirements.txt
-python app.py
+python app.py                       # serves http://127.0.0.1:7860
 ```
 
 It includes frozen model checkpoints and three explicitly selected PTB-XL
