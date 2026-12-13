@@ -17,10 +17,11 @@ released evidence from a fresh clone.
 
 ![Perturbation compass: bootstrap direction spread for the IKr-blocker and ischemia perturbations, and treatment-arm projections on the frozen IKr direction](electrical-body-clock/demo/hf_space/figures/fig_perturbation_compass.png)
 
-*The frozen IKr direction (blue) is stable under bootstrap; acute ischemia (orange)
-is diffuse. Right: drug-arm projections on that frozen direction.*
+*Left: the frozen IKr direction (blue) is stable under bootstrap; acute ischemia
+(orange) is diffuse. Top right: drug-arm projections on that frozen direction.
+Bottom right: the unsigned radius keeps magnitude, the signed projection keeps one direction.*
 
-Built for Built with Claude: Life Sciences 2026 (Researcher track) by Jaron Mohammed.
+Made by Jaron Mohammed for the Built with Claude: Life Sciences 2026 hackathon (Researcher track).
 Research demonstration only; not a clinical device.
 
 ## Quickstart
